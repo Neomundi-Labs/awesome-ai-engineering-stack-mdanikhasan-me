@@ -585,7 +585,7 @@ Open-source tools for building, testing, serving, and running AI systems. Every 
 
 ## LLMOps, Observability and Tracing
 
-*15 projects · OpenTelemetry instrumentors and self-hosted backends for tracing agent runs, token spend, latency, and quality.*
+*16 projects · OpenTelemetry instrumentors and self-hosted backends for tracing agent runs, token spend, latency, and quality.*
 
 - [Langfuse](https://github.com/langfuse/langfuse) - LLM tracing, prompt management, datasets, and evals; MIT core with separate enterprise directories.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for logs, metrics, and AI agent traces.
@@ -602,6 +602,7 @@ Open-source tools for building, testing, serving, and running AI systems. Every 
 - [Laminar](https://github.com/lmnr-ai/lmnr) - Apache-2.0 tracing, evaluation, and debugging platform built for AI agents.
 - [OpenLIT](https://github.com/openlit/openlit) - Apache-2.0 OpenTelemetry-native observability and GPU/LLM monitoring stack.
 - [OpenInference](https://github.com/Arize-ai/openinference) - Apache-2.0 OpenTelemetry conventions and instrumentors for tracing AI frameworks.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Groups agent observations by mission and compares matching steps across runs with a local replay fixture.
 
 <p align="right"><sub><a href="#contents">Back to contents ↑</a></sub></p>
 
