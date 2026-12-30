@@ -7,72 +7,86 @@
 </p>
 
 <p align="center">
-  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-  <a href="https://github.com/mdanikhasan-me/awesome-ai-engineering-stack/releases"><img src="https://img.shields.io/badge/release-v1.0.0-0969da?style=flat-square" alt="Release v1.0.0"></a>
-  <a href="#contents"><img src="https://img.shields.io/badge/projects-375%20verified-8250df?style=flat-square" alt="375 verified projects"></a>
-  <a href="#contents"><img src="https://img.shields.io/badge/layers-22%20areas-1f883d?style=flat-square" alt="22 stack areas"></a>
-  <img src="https://img.shields.io/badge/reviewed-Dec%2030%202026-0a7b83?style=flat-square" alt="Reviewed December 30 2026">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-6e7781?style=flat-square" alt="CC0 1.0 license"></a>
-  <img src="https://img.shields.io/github/last-commit/mdanikhasan-me/awesome-ai-engineering-stack?style=flat-square&label=last%20commit" alt="Last commit">
+  <a href="https://awesome.re"><img src="https://img.shields.io/badge/Awesome-list-2563eb?style=flat-square" alt="Awesome list"></a>
+  <a href="https://github.com/mdanikhasan-me/awesome-ai-engineering-stack/releases"><img src="https://img.shields.io/badge/release-v1.0.0-1e293b?style=flat-square" alt="Release v1.0.0"></a>
+  <a href="#contents"><img src="https://img.shields.io/badge/catalog-375%20repos%20%C2%B7%2022%20areas-1e293b?style=flat-square" alt="375 repos across 22 areas"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-1e293b?style=flat-square" alt="CC0 1.0 license"></a>
 </p>
 
-# Awesome AI Engineering Stack
+<p align="center">
+  <a href="#how-the-stack-fits-together">Architecture</a> &nbsp;&middot;&nbsp;
+  <a href="#starter-stacks">Starter Stacks</a> &nbsp;&middot;&nbsp;
+  <a href="#contents">All 22 Areas</a> &nbsp;&middot;&nbsp;
+  <a href="#selection-rules">Rules</a> &nbsp;&middot;&nbsp;
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
 
-A curated list of open-source tools for building, evaluating, serving, and operating AI systems.
+<br>
 
-Every repository here was checked on **December 30, 2026**. Archived, abandoned, and closed-source projects stay out. When a project uses AGPL, GPL, SSPL, BSL, or separate enterprise folders, the note next to its link says so.
+Open-source tools for building, testing, serving, and running AI systems. Every link here was checked on **December 30, 2026**. Archived, abandoned, and closed-source projects stay out. If a project uses AGPL, GPL, SSPL, BSL, or paid enterprise folders, the note beside its link says so.
 
-## Architecture Overview
+## How the Stack Fits Together
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-architecture-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stack-architecture-light.svg">
-    <img alt="End-to-End AI Engineering Stack Map" src="assets/stack-architecture-dark.svg" width="100%">
+    <img alt="End-to-End Open-Source AI Engineering Stack Architecture" src="assets/stack-architecture-dark.svg" width="100%">
   </picture>
 </p>
 
-### Find the right layer
+<details>
+<summary><strong>Quick lookup: find the right layer for your task</strong></summary>
 
-| If you want to... | Start here |
+<br>
+
+| What you want to do | Go to |
 | --- | --- |
 | Connect models to tools, UIs, or other agents | [MCP](#model-context-protocol-mcp) · [Agent Protocols & Skills](#agent-protocols-skills-and-interoperability) |
 | Build tool-using or multi-agent apps | [AI Agents](#ai-agents-and-orchestration) · [Durable Execution](#durable-execution-and-agent-workflows) · [Agent Memory](#agent-memory-and-context-engineering) |
-| Run AI coding agents or isolate untrusted code | [AI Coding Agents](#ai-coding-agents-and-harnesses) · [Agent Sandboxes](#agent-sandboxes-and-secure-code-execution) |
+| Run coding agents or isolate untrusted code | [AI Coding Agents](#ai-coding-agents-and-harnesses) · [Agent Sandboxes](#agent-sandboxes-and-secure-code-execution) |
 | Automate browsers or enforce JSON outputs | [Browser & GUI Agents](#browser-gui-and-computer-use-agents) · [Structured Outputs](#structured-outputs-and-constrained-generation) |
-| Build RAG, search, or document parsing pipelines | [RAG & Vector DBs](#rag-hybrid-search-and-vector-databases) · [Document AI & Web Ingestion](#document-ai-ocr-and-web-ingestion) |
-| Prepare datasets, fine-tune, or run RL post-training | [AI & Synthetic Data](#ai-data-synthetic-data-and-dataset-engineering) · [Training & RL](#model-training-fine-tuning-and-post-training-rl) · [Kernels & Quantization](#kernels-quantization-and-model-optimization) |
+| Parse PDFs and web pages or build RAG search | [RAG & Vector DBs](#rag-hybrid-search-and-vector-databases) · [Document AI & Web Ingestion](#document-ai-ocr-and-web-ingestion) |
+| Prepare datasets, fine-tune, or run RL training | [AI & Synthetic Data](#ai-data-synthetic-data-and-dataset-engineering) · [Training & RL](#model-training-fine-tuning-and-post-training-rl) · [Kernels & Quantization](#kernels-quantization-and-model-optimization) |
 | Serve models locally, on GPUs, or behind a gateway | [Inference & Serving](#llm-inference-model-serving-and-gpu-orchestration) · [AI Gateways & Routing](#ai-gateways-routing-and-caching) |
-| Test quality, run red-teaming, or trace production | [Evaluation & Benchmarks](#llm-evaluation-and-benchmarks) · [Safety & Guardrails](#ai-safety-red-teaming-and-guardrails) · [LLMOps & Observability](#llmops-observability-and-tracing) |
+| Test quality, run red-teaming, or trace live runs | [Evaluation & Benchmarks](#llm-evaluation-and-benchmarks) · [Safety & Guardrails](#ai-safety-red-teaming-and-guardrails) · [LLMOps & Observability](#llmops-observability-and-tracing) |
 | Build voice agents, media pipelines, or chat UIs | [Voice & Multimodal AI](#voice-audio-and-multimodal-ai) · [AI App Platforms](#ai-app-platforms-frontends-and-workbenches) · [ML Lifecycle](#ml-lifecycle-and-experiment-tracking) |
 
-## Starter Blueprints
+</details>
+
+## Starter Stacks
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/starter-blueprints-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/starter-blueprints-light.svg">
-    <img alt="Four Proven Open-Source Starter Stacks" src="assets/starter-blueprints-dark.svg" width="100%">
+    <img alt="Four Proven Open-Source AI Starter Stacks" src="assets/starter-blueprints-dark.svg" width="100%">
   </picture>
 </p>
 
 <details>
-<summary><strong>Read plain-English notes on the four starter stacks</strong></summary>
+<summary><strong>Read plain notes on how these four stacks work</strong></summary>
 
-1. **Production RAG & Knowledge Stack:** Parse PDFs and web pages with Docling or Firecrawl, store hybrid indexes in Qdrant or PostgreSQL with pgvector, wire retrieval with LlamaIndex or Haystack, score faithfulness with Ragas, and trace every query in Langfuse.
-2. **Autonomous Tool & Coding Agent Stack:** Build the control loop in LangGraph or Pydantic AI, connect external tools over MCP or A2A, run generated code inside OpenSandbox or E2B, keep long-term context in Mem0 or Graphiti, wrap long jobs in Temporal, and debug runs in Opik.
-3. **Private & Local-First AI Stack:** Run open-weight models on your own machines with Ollama, llama.cpp, or vLLM, place LiteLLM or Bifrost in front for keys and rate limits, give teams Open WebUI or LibreChat, and scrub PII with Presidio.
-4. **Fine-Tuning & RL Post-Training Stack:** Filter corpora with Hugging Face Datasets and DataTrove, run LoRA or GRPO training with Unsloth, TRL, or verl, test checkpoints with Inspect AI or Harbor, serve with vLLM or SGLang, and track experiments in MLflow.
+<br>
+
+1. **Production RAG & Search:** Parse PDFs and web pages with Docling or Firecrawl. Store hybrid indexes in Qdrant or PostgreSQL with pgvector. Wire retrieval with LlamaIndex or Haystack. Check answer quality with Ragas and trace calls in Langfuse.
+2. **Tool & Coding Agents:** Build the agent loop in LangGraph or Pydantic AI. Connect tools over MCP or A2A. Run generated code inside OpenSandbox or E2B. Keep long-term memory in Mem0 or Graphiti. Wrap long jobs in Temporal and trace runs in Opik.
+3. **Private & Local-First AI:** Run open-weight models on your own machines with Ollama, llama.cpp, or vLLM. Put LiteLLM or Bifrost in front for API keys and rate limits. Give your team Open WebUI or LibreChat and scrub PII with Presidio.
+4. **Fine-Tuning & RL Post-Training:** Clean datasets with Hugging Face Datasets and DataTrove. Train with LoRA or GRPO using Unsloth, TRL, or verl. Test checkpoints with Inspect AI or Harbor, serve with vLLM or SGLang, and track runs in MLflow.
 
 </details>
 
 ## Contents
 
-**1. Protocols, Skills & Tooling** (25 projects)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**1. Protocols, Skills & Tooling** (25)
 - [Model Context Protocol (MCP)](#model-context-protocol-mcp) (15)
 - [Agent Protocols, Skills and Interoperability](#agent-protocols-skills-and-interoperability) (10)
 
-**2. Agents, Coding & Execution** (99 projects)
+**2. Agents, Coding & Execution** (99)
 - [AI Agents and Orchestration](#ai-agents-and-orchestration) (31)
 - [Durable Execution and Agent Workflows](#durable-execution-and-agent-workflows) (6)
 - [AI Coding Agents and Harnesses](#ai-coding-agents-and-harnesses) (18)
@@ -81,45 +95,39 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 - [Browser, GUI and Computer-Use Agents](#browser-gui-and-computer-use-agents) (11)
 - [Structured Outputs and Constrained Generation](#structured-outputs-and-constrained-generation) (7)
 
-**3. Knowledge, Documents & Data** (66 projects)
+**3. Knowledge, Documents & Data** (66)
 - [RAG, Hybrid Search and Vector Databases](#rag-hybrid-search-and-vector-databases) (28)
 - [Document AI, OCR and Web Ingestion](#document-ai-ocr-and-web-ingestion) (24)
 - [AI Data, Synthetic Data and Dataset Engineering](#ai-data-synthetic-data-and-dataset-engineering) (14)
 
-**4. Training, RL & ML Lifecycle** (54 projects)
+</td>
+<td width="50%" valign="top">
+
+**4. Training, RL & ML Lifecycle** (54)
 - [ML Lifecycle and Experiment Tracking](#ml-lifecycle-and-experiment-tracking) (12)
 - [Model Training, Fine-Tuning and Post-Training (RL)](#model-training-fine-tuning-and-post-training-rl) (30)
 - [Kernels, Quantization and Model Optimization](#kernels-quantization-and-model-optimization) (12)
 
-**5. Inference, Serving & Gateways** (52 projects)
+**5. Inference, Serving & Gateways** (52)
 - [LLM Inference, Model Serving and GPU Orchestration](#llm-inference-model-serving-and-gpu-orchestration) (35)
 - [AI Gateways, Routing and Caching](#ai-gateways-routing-and-caching) (17)
 
-**6. Evaluation, Safety & Observability** (44 projects)
+**6. Evaluation, Safety & Observability** (44)
 - [LLM Evaluation and Benchmarks](#llm-evaluation-and-benchmarks) (17)
 - [AI Safety, Red Teaming and Guardrails](#ai-safety-red-teaming-and-guardrails) (12)
 - [LLMOps, Observability and Tracing](#llmops-observability-and-tracing) (15)
 
-**7. Voice, Multimodal & App Platforms** (35 projects)
+**7. Voice, Multimodal & App Platforms** (35)
 - [Voice, Audio and Multimodal AI](#voice-audio-and-multimodal-ai) (21)
 - [AI App Platforms, Frontends and Workbenches](#ai-app-platforms-frontends-and-workbenches) (14)
 
-<details>
-<summary><strong>View catalog coverage chart across all 22 stack areas</strong></summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-distribution-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-distribution-light.svg">
-    <img alt="Catalog Coverage by Stack Area" src="assets/stack-distribution-dark.svg" width="100%">
-  </picture>
-</p>
-
-</details>
+</td>
+</tr>
+</table>
 
 ## Model Context Protocol (MCP)
 
-*Specs, official SDKs, debuggers, and gateways for connecting AI models to external tools and data.*
+*15 projects · Specs, official SDKs, debuggers, and gateways for connecting AI models to external tools and data.*
 
 - [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) - Official MCP specification and documentation.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK for building MCP clients and servers.
@@ -141,7 +149,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Agent Protocols, Skills and Interoperability
 
-*Open standards for agent-to-agent tasks, frontend streaming, portable skill files, and shared tool auth.*
+*10 projects · Open standards for agent-to-agent tasks, frontend streaming, portable skill files, and shared tool auth.*
 
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Open protocol letting agents discover each other and delegate tasks across systems.
 - [A2A Python SDK](https://github.com/a2aproject/a2a-python) - Official Python SDK for building A2A clients and servers.
@@ -158,7 +166,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## AI Agents and Orchestration
 
-*Libraries and frameworks for tool calling, state management, and multi-agent coordination across Python, TypeScript, Go, Rust, and Java.*
+*31 projects · Libraries and frameworks for tool calling, state management, and multi-agent coordination across Python, TypeScript, Go, Rust, and Java.*
 
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Stateful Python graph runtime for long-running agents with checkpoints and human review.
 - [LangGraph.js](https://github.com/langchain-ai/langgraphjs) - TypeScript and JavaScript version of LangGraph for stateful agent workflows.
@@ -196,7 +204,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Durable Execution and Agent Workflows
 
-*Workflow engines that keep long-running agents reliable across crashes, timeouts, retries, and human approvals.*
+*6 projects · Workflow engines that keep long-running agents reliable across crashes, timeouts, retries, and human approvals.*
 
 - [Temporal](https://github.com/temporalio/temporal) - Durable execution platform that checkpoints agent steps and resumes safely after failures.
 - [Restate](https://github.com/restatedev/restate) - Rust durable execution runtime for resilient agent workflows and state; BSL-1.1 server with MIT SDKs.
@@ -209,7 +217,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## AI Coding Agents and Harnesses
 
-*Open coding tools and terminal harnesses that read codebases, edit files, run tests, and manage git workflows.*
+*18 projects · Open coding tools and terminal harnesses that read codebases, edit files, run tests, and manage git workflows.*
 
 - [OpenCode](https://github.com/anomalyco/opencode) - MIT coding agent for terminal and desktop with multi-provider model support.
 - [OpenAI Codex CLI](https://github.com/openai/codex) - Apache-2.0 terminal coding agent written in Rust.
@@ -234,7 +242,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Agent Sandboxes and Secure Code Execution
 
-*MicroVMs, kernels, and sandbox runtimes for safely running untrusted code and shell commands written by AI agents.*
+*13 projects · MicroVMs, kernels, and sandbox runtimes for safely running untrusted code and shell commands written by AI agents.*
 
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Lightweight Linux microVMs used as the isolation layer behind cloud agent sandboxes.
 - [gVisor](https://github.com/gvisor/gvisor) - User-space application kernel that isolates container workloads from the host OS.
@@ -254,7 +262,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Agent Memory and Context Engineering
 
-*Persistent state, temporal knowledge graphs, and prompt compression tools for long-lived agents.*
+*13 projects · Persistent state, temporal knowledge graphs, and prompt compression tools for long-lived agents.*
 
 - [claude-mem](https://github.com/thedotmack/claude-mem) - Apache-2.0 persistent context engine that captures and compresses coding agent sessions.
 - [Headroom](https://github.com/headroomlabs-ai/headroom) - Apache-2.0 proxy that compresses tool outputs, logs, and RAG chunks before they hit the model.
@@ -274,7 +282,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Browser, GUI and Computer-Use Agents
 
-*Tools for agents that drive web browsers, desktop apps, and mobile interfaces.*
+*11 projects · Tools for agents that drive web browsers, desktop apps, and mobile interfaces.*
 
 - [Browser Use](https://github.com/browser-use/browser-use) - MIT framework and stealth browser layer for web-navigating AI agents.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Official Chrome DevTools MCP server letting agents inspect and control live browser tabs.
@@ -292,7 +300,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Structured Outputs and Constrained Generation
 
-*Libraries and grammar engines that force LLM outputs to match JSON schemas, types, or regex rules.*
+*7 projects · Libraries and grammar engines that force LLM outputs to match JSON schemas, types, or regex rules.*
 
 - [Outlines](https://github.com/dottxt-ai/outlines) - Apache-2.0 library for schema-, regex-, and grammar-constrained model generation.
 - [Instructor](https://github.com/567-labs/instructor) - MIT Pydantic extraction, validation, and automatic retry layer across LLM providers.
@@ -306,7 +314,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## RAG, Hybrid Search and Vector Databases
 
-*Retrieval engines, vector and graph stores, and embedding or reranking libraries for grounded search.*
+*28 projects · Retrieval engines, vector and graph stores, and embedding or reranking libraries for grounded search.*
 
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Apache-2.0 end-to-end RAG engine with layout-aware parsing and grounded citations.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - MIT graph-and-vector RAG system designed for fast incremental indexing.
@@ -341,7 +349,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Document AI, OCR and Web Ingestion
 
-*Parsers, OCR engines, chunkers, and web crawlers that turn messy PDFs, scans, and websites into clean text for AI.*
+*24 projects · Parsers, OCR engines, chunkers, and web crawlers that turn messy PDFs, scans, and websites into clean text for AI.*
 
 - [MarkItDown](https://github.com/microsoft/markitdown) - MIT Python utility converting Office docs, PDFs, HTML, and audio into Markdown.
 - [Docling](https://github.com/docling-project/docling) - MIT document parser extracting tables, layout, and Markdown for RAG pipelines.
@@ -372,7 +380,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## AI Data, Synthetic Data and Dataset Engineering
 
-*Tools for loading, filtering, labeling, and generating high-quality training and evaluation datasets.*
+*14 projects · Tools for loading, filtering, labeling, and generating high-quality training and evaluation datasets.*
 
 - [DuckDB](https://github.com/duckdb/duckdb) - MIT embedded analytical SQL database for fast local data pipelines.
 - [Polars](https://github.com/pola-rs/polars) - MIT Rust-backed DataFrame engine for high-speed tabular preprocessing.
@@ -393,7 +401,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## ML Lifecycle and Experiment Tracking
 
-*Experiment trackers, data versioning, feature stores, and ML workflow orchestrators.*
+*12 projects · Experiment trackers, data versioning, feature stores, and ML workflow orchestrators.*
 
 - [MLflow](https://github.com/mlflow/mlflow) - Apache-2.0 platform for experiment tracking, model registries, GenAI tracing, and evals.
 - [Prefect](https://github.com/PrefectHQ/prefect) - Apache-2.0 Python workflow orchestrator for data and AI pipelines.
@@ -412,7 +420,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Model Training, Fine-Tuning and Post-Training (RL)
 
-*Frameworks for pre-training, LoRA fine-tuning, distributed compute, and GRPO or agentic reinforcement learning.*
+*30 projects · Frameworks for pre-training, LoRA fine-tuning, distributed compute, and GRPO or agentic reinforcement learning.*
 
 - [Transformers](https://github.com/huggingface/transformers) - Apache-2.0 standard model library for open-weight language, vision, and audio models.
 - [PyTorch](https://github.com/pytorch/pytorch) - Core tensor and deep-learning framework for research and production training.
@@ -449,7 +457,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Kernels, Quantization and Model Optimization
 
-*Low-level GPU kernels, quantization toolkits, tokenizers, and safe weight formats that speed up training and serving.*
+*12 projects · Low-level GPU kernels, quantization toolkits, tokenizers, and safe weight formats that speed up training and serving.*
 
 - [FlashAttention](https://github.com/Dao-AILab/flash-attention) - BSD-3-Clause fast, memory-efficient exact attention kernels for GPUs.
 - [Triton](https://github.com/triton-lang/triton) - MIT open-source language and compiler for writing custom GPU kernels in Python.
@@ -468,7 +476,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## LLM Inference, Model Serving and GPU Orchestration
 
-*Serving engines, KV-cache layers, local and Apple Silicon runners, and Kubernetes GPU schedulers.*
+*35 projects · Serving engines, KV-cache layers, local and Apple Silicon runners, and Kubernetes GPU schedulers.*
 
 - [vLLM](https://github.com/vllm-project/vllm) - Apache-2.0 high-throughput LLM serving engine with PagedAttention and an OpenAI API.
 - [SGLang](https://github.com/sgl-project/sglang) - Apache-2.0 fast serving runtime with RadixAttention for LLMs, VLMs, and structured decoding.
@@ -510,7 +518,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## AI Gateways, Routing and Caching
 
-*Provider-neutral API proxies, smart model routers, semantic caches, and MCP gateways.*
+*17 projects · Provider-neutral API proxies, smart model routers, semantic caches, and MCP gateways.*
 
 - [LiteLLM](https://github.com/BerriAI/litellm) - Rust-core and Python gateway unifying 100+ LLM APIs; MIT core with separate enterprise features.
 - [New API](https://github.com/QuantumNous/new-api) - AGPL-3.0 self-hosted AI gateway supporting OpenAI, Claude, and Gemini formats.
@@ -534,7 +542,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## LLM Evaluation and Benchmarks
 
-*Test harnesses and benchmark suites for scoring models, RAG pipelines, and multi-step agents repeatably.*
+*17 projects · Test harnesses and benchmark suites for scoring models, RAG pipelines, and multi-step agents repeatably.*
 
 - [DeepEval](https://github.com/confident-ai/deepeval) - Apache-2.0 pytest-style evaluation framework for LLM, RAG, and agent CI tests.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and benchmark registry for testing LLMs and agent workflows.
@@ -558,7 +566,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## AI Safety, Red Teaming and Guardrails
 
-*Adversarial scanners, runtime guardrails, PII redactors, and security auditors for models, MCP servers, and agent skills.*
+*12 projects · Adversarial scanners, runtime guardrails, PII redactors, and security auditors for models, MCP servers, and agent skills.*
 
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Apache-2.0 security scanner that inspects AI agent skills for hidden risks and malicious code.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - MIT declarative CLI for prompt testing, red teaming, and CI security scans.
@@ -577,7 +585,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## LLMOps, Observability and Tracing
 
-*OpenTelemetry instrumentors and self-hosted backends for tracing agent runs, token spend, latency, and quality.*
+*15 projects · OpenTelemetry instrumentors and self-hosted backends for tracing agent runs, token spend, latency, and quality.*
 
 - [Langfuse](https://github.com/langfuse/langfuse) - LLM tracing, prompt management, datasets, and evals; MIT core with separate enterprise directories.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for logs, metrics, and AI agent traces.
@@ -599,7 +607,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## Voice, Audio and Multimodal AI
 
-*Real-time voice agent frameworks, speech recognition, neural text-to-speech, VAD, and diffusion engines.*
+*21 projects · Real-time voice agent frameworks, speech recognition, neural text-to-speech, VAD, and diffusion engines.*
 
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - GPL-3.0 node-based engine and API backend for image, video, and audio diffusion workflows.
 - [Whisper](https://github.com/openai/whisper) - MIT multilingual speech recognition and translation models.
@@ -627,7 +635,7 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 ## AI App Platforms, Frontends and Workbenches
 
-*Self-hosted chat workspaces, visual workflow builders, and frontend libraries for shipping AI interfaces.*
+*14 projects · Self-hosted chat workspaces, visual workflow builders, and frontend libraries for shipping AI interfaces.*
 
 - [n8n](https://github.com/n8n-io/n8n) - Visual workflow automation with native AI agents and MCP; fair-code Sustainable Use License.
 - [Dify](https://github.com/langgenius/dify) - Self-hosted visual platform for RAG pipelines and agent workflows; Apache-2.0 with conditions.
@@ -646,31 +654,25 @@ Every repository here was checked on **December 30, 2026**. Archived, abandoned,
 
 <p align="right"><sub><a href="#contents">Back to contents ↑</a></sub></p>
 
-## Selection Criteria
+## Selection Rules
 
-Projects stay in this list when they meet four basic rules:
+Projects belong in this list when they meet four rules:
 
-- **Open source:** The repo has public source code and a clear license. Notes next to links flag AGPL, GPL, SSPL, BSL, and separate enterprise folders.
-- **Active maintenance:** The repo is not archived and shows active engineering work.
-- **Clear job in the stack:** Each tool solves a real AI engineering problem.
-- **Verified link:** Every URL points to the current canonical GitHub repository.
+- **Open source:** The repo has public code and a clear license. Notes flag AGPL, GPL, SSPL, BSL, or separate paid enterprise folders.
+- **Active:** The repo is not archived and still receives updates.
+- **Real tool:** The project solves a clear AI engineering task and is not a thin API wrapper.
+- **Live link:** Every link points to the project's current main GitHub repo.
 
 ## Contributing
 
-Suggestions and updates are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, or check [CHANGELOG.md](CHANGELOG.md) to see what changed in each release.
+Pull requests and fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding a project, or check [CHANGELOG.md](CHANGELOG.md) to see what changed in each release.
 
 ---
 
 <p align="center">
   <sub>
-    Curated and maintained by <strong>MD Anik Hasan (Sawlper)</strong> ·
-    <a href="https://mdanikhasan.com">mdanikhasan.com</a>
-  </sub>
-</p>
-
-<p align="center">
-  <sub>
-    List content released under
-    <a href="LICENSE">CC0 1.0 Universal</a>.
+    Maintained by <strong>MD Anik Hasan (Sawlper)</strong> &middot;
+    <a href="https://mdanikhasan.com">mdanikhasan.com</a> &middot;
+    Released under <a href="LICENSE">CC0 1.0 Universal</a>
   </sub>
 </p>

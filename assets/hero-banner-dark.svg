@@ -1,94 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-label="Awesome AI Engineering Stack banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380"
+     role="img" aria-labelledby="hero-banner-dark-title hero-banner-dark-desc">
+  <title id="hero-banner-dark-title">Awesome AI Engineering Stack</title>
+  <desc id="hero-banner-dark-desc">Curated catalog of 375 active open-source AI engineering projects organized across 22 stack areas and 4 core architectural layers.</desc>
   <defs>
-    <pattern id="dotgrid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#21262D"/>
+    <clipPath id="hero-banner-dark-clip">
+      <rect x="0.5" y="0.5" width="1279" height="379" rx="12"/>
+    </clipPath>
+    <pattern id="hero-banner-dark-lattice" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.25" fill="#8E99AA" opacity="0.20"/>
     </pattern>
-    <linearGradient id="accentbar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#58A6FF"/>
-      <stop offset="18%" stop-color="#A371F7"/>
-      <stop offset="36%" stop-color="#3FB950"/>
-      <stop offset="54%" stop-color="#F78166"/>
-      <stop offset="72%" stop-color="#D29922"/>
-      <stop offset="88%" stop-color="#F778BA"/>
-      <stop offset="100%" stop-color="#39C5CF"/>
-    </linearGradient>
+    <radialGradient id="hero-banner-dark-wash" cx="76%" cy="16%" r="68%">
+      <stop offset="0%" stop-color="#1E3A70" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="1199" height="327" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
-  <rect x="1" y="1" width="1198" height="326" rx="16" fill="url(#dotgrid-dark)"/>
-  <rect x="1" y="1" width="1198" height="4" rx="2" fill="url(#accentbar-dark)"/>
+  <g clip-path="url(#hero-banner-dark-clip)">
+    <!-- Canvas ground -->
+    <rect x="0" y="0" width="1280" height="380" fill="#0D1117"/>
 
-  <!-- Left panel content -->
-  <rect x="48" y="34" width="330" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <circle cx="64" cy="47" r="4" fill="#3FB950"/>
-  <text x="76" y="51" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8B949E">OPEN-SOURCE AI STACK · RELEASE v1.0.0</text>
+    <!-- Right pane background wash + precision dot lattice -->
+    <rect x="816" y="0" width="464" height="380" fill="url(#hero-banner-dark-wash)"/>
+    <rect x="816" y="0" width="464" height="380" fill="url(#hero-banner-dark-lattice)"/>
 
-  <text x="48" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8" fill="#F0F6FC">Awesome AI Engineering Stack</text>
+    <!-- Single top architectural hairline accent rule -->
+    <line x1="68" y1="1.25" x2="1280" y2="1.25" stroke="#6E9EFF" stroke-width="2.5"/>
 
-  <text x="48" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#8B949E">Curated open-source tools for building, testing, serving, and monitoring AI systems.</text>
+    <!-- Split vertical interior hairline -->
+    <line x1="816" y1="0" x2="816" y2="380" stroke="#1B222E" stroke-width="1"/>
 
-  <!-- Stat chips -->
-  <rect x="48" y="166" width="186" height="38" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="64" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#58A6FF">375</text>
-  <text x="102" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8B949E">verified projects</text>
+    <!-- Left pane: Kicker -->
+    <circle cx="72" cy="70" r="3.8" fill="#6E9EFF">
+      <animate attributeName="opacity" values="1;0.45;1" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="86" y="74" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="500"
+          letter-spacing="1.8" fill="#8E99AA">OPEN-SOURCE AI ENGINEERING CATALOG  ·  V1.0.0</text>
 
-  <rect x="246" y="166" width="148" height="38" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="262" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#A371F7">22</text>
-  <text x="288" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8B949E">stack areas</text>
+    <!-- Left pane: Display title (tight negative tracking) -->
+    <text x="68" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700"
+          letter-spacing="-2.1" fill="#F0F4F8">Awesome AI</text>
+    <text x="68" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700"
+          letter-spacing="-2.1" fill="#F0F4F8">Engineering Stack</text>
 
-  <rect x="406" y="166" width="212" height="38" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="422" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#3FB950">Reviewed Dec 30, 2026</text>
+    <!-- Left pane: Plain tagline -->
+    <text x="68" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="400"
+          letter-spacing="-0.15" fill="#8E99AA">Active open-source tools for agents, RAG, inference, training, and evals.</text>
 
-  <rect x="630" y="166" width="110" height="38" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="646" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#8B949E">CC0-1.0</text>
+    <!-- Left pane: Metadata chips -->
+    <rect x="68" y="292" width="172" height="34" rx="17" fill="#131822" stroke="#252D3B" stroke-width="1"/><circle cx="83" cy="309.0" r="3.2" fill="#6E9EFF"/><text x="94" y="313.0" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="12" fill="#C9D2DF">375 verified repos</text><rect x="250" y="292" width="130" height="34" rx="17" fill="#131822" stroke="#252D3B" stroke-width="1"/><text x="315.0" y="313.0" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="12" fill="#C9D2DF">22 stack areas</text><rect x="390" y="292" width="173" height="34" rx="17" fill="#131822" stroke="#252D3B" stroke-width="1"/><text x="476.5" y="313.0" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="12" fill="#C9D2DF">Checked Dec 30, 2026</text><text x="581" y="313.0" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="12" fill="#788497">CC0-1.0</text>
 
-  <!-- Pillar pills -->
-  
-  <rect x="48.0" y="224" width="136.5" height="28" rx="14" fill="#13233A" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="61.0" cy="238" r="3.5" fill="#58A6FF"/>
-  <text x="71.0" y="242.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#58A6FF">Protocols &amp; MCP</text>
-  <rect x="194.5" y="224" width="136.5" height="28" rx="14" fill="#22193B" stroke="#A371F7" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="207.5" cy="238" r="3.5" fill="#A371F7"/>
-  <text x="217.5" y="242.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#A371F7">Agents &amp; Coding</text>
-  <rect x="341.0" y="224" width="101.0" height="28" rx="14" fill="#12291A" stroke="#3FB950" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="354.0" cy="238" r="3.5" fill="#3FB950"/>
-  <text x="364.0" y="242.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#3FB950">RAG &amp; Data</text>
-  <rect x="452.0" y="224" width="122.3" height="28" rx="14" fill="#321A14" stroke="#F78166" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="465.0" cy="238" r="3.5" fill="#F78166"/>
-  <text x="475.0" y="242.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F78166">Training &amp; RL</text>
-  <rect x="48.0" y="260" width="157.8" height="28" rx="14" fill="#2E220D" stroke="#D29922" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="61.0" cy="274" r="3.5" fill="#D29922"/>
-  <text x="71.0" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#D29922">Serving &amp; Gateways</text>
-  <rect x="215.8" y="260" width="129.4" height="28" rx="14" fill="#321729" stroke="#F778BA" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="228.8" cy="274" r="3.5" fill="#F778BA"/>
-  <text x="238.8" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F778BA">Evals &amp; Safety</text>
-  <rect x="355.2" y="260" width="150.7" height="28" rx="14" fill="#10282C" stroke="#39C5CF" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="368.2" cy="274" r="3.5" fill="#39C5CF"/>
-  <text x="378.2" y="278.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#39C5CF">Voice &amp; Platforms</text>
+    <!-- Right pane: Precision isometric stack emblem -->
+    <line x1="964.0" y1="40.0" x2="964.0" y2="279.0" stroke="#252D3B" stroke-width="1" stroke-dasharray="3,4"/>
+  <path d="M 872.0 227.0 L 964.0 261.0 L 964.0 266.0 L 872.0 232.0 Z" fill="#18202E" stroke="#2D3748" stroke-width="1" stroke-linejoin="round" opacity="0.85"/>
+  <path d="M 964.0 261.0 L 1056.0 227.0 L 1056.0 232.0 L 964.0 266.0 Z" fill="#18202E" stroke="#2D3748" stroke-width="1" stroke-linejoin="round" opacity="0.65"/>
+  <polygon points="964.0,193.0 1056.0,227.0 964.0,261.0 872.0,227.0" fill="#131822" stroke="#2D3748" stroke-width="1.25" stroke-linejoin="round"/>
+  <circle cx="964.0" cy="227.0" r="2.6" fill="#0D1117" stroke="#252D3B" stroke-width="1.2"/>
+  <line x1="1066.0" y1="227.0" x2="1082.0" y2="227.0" stroke="#252D3B" stroke-width="1"/>
+  <text x="1090.0" y="230.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#788497">04 SERVING &amp; OPS</text>
+  <path d="M 872.0 182.0 L 964.0 216.0 L 964.0 221.0 L 872.0 187.0 Z" fill="#18202E" stroke="#2D3748" stroke-width="1" stroke-linejoin="round" opacity="0.85"/>
+  <path d="M 964.0 216.0 L 1056.0 182.0 L 1056.0 187.0 L 964.0 221.0 Z" fill="#18202E" stroke="#2D3748" stroke-width="1" stroke-linejoin="round" opacity="0.65"/>
+  <polygon points="964.0,148.0 1056.0,182.0 964.0,216.0 872.0,182.0" fill="#131822" stroke="#2D3748" stroke-width="1.25" stroke-linejoin="round"/>
+  <circle cx="964.0" cy="182.0" r="2.6" fill="#0D1117" stroke="#252D3B" stroke-width="1.2"/>
+  <line x1="1066.0" y1="182.0" x2="1082.0" y2="182.0" stroke="#252D3B" stroke-width="1"/>
+  <text x="1090.0" y="185.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#788497">03 DATA &amp; TRAINING</text>
+  <path d="M 872.0 137.0 L 964.0 171.0 L 964.0 176.0 L 872.0 142.0 Z" fill="#3B65BE" stroke="#6E9EFF" stroke-width="1" stroke-linejoin="round" opacity="0.85"/>
+  <path d="M 964.0 171.0 L 1056.0 137.0 L 1056.0 142.0 L 964.0 176.0 Z" fill="#3B65BE" stroke="#6E9EFF" stroke-width="1" stroke-linejoin="round" opacity="0.65"/>
+  <polygon points="964.0,103.0 1056.0,137.0 964.0,171.0 872.0,137.0" fill="#132038" stroke="#6E9EFF" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="918.0" y1="120.0" x2="1010.0" y2="154.0" stroke="#6E9EFF" stroke-width="0.9" opacity="0.28"/>
+  <line x1="1010.0" y1="120.0" x2="918.0" y2="154.0" stroke="#6E9EFF" stroke-width="0.9" opacity="0.28"/>
+  <circle cx="964.0" cy="137.0" r="9" fill="none" stroke="#6E9EFF" stroke-width="1.1" opacity="0.45"><animate attributeName="r" values="7;15;7" dur="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0.08;0.55" dur="4.2s" repeatCount="indefinite"/></circle>
+  <circle cx="964.0" cy="137.0" r="4.2" fill="#6E9EFF"/>
+  <line x1="1066.0" y1="137.0" x2="1082.0" y2="137.0" stroke="#6E9EFF" stroke-width="1"/>
+  <text x="1090.0" y="140.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#6E9EFF">02 AGENTS &amp; RAG</text>
+  <path d="M 872.0 92.0 L 964.0 126.0 L 964.0 131.0 L 872.0 97.0 Z" fill="#18202E" stroke="#2D3748" stroke-width="1" stroke-linejoin="round" opacity="0.85"/>
+  <path d="M 964.0 126.0 L 1056.0 92.0 L 1056.0 97.0 L 964.0 131.0 Z" fill="#18202E" stroke="#2D3748" stroke-width="1" stroke-linejoin="round" opacity="0.65"/>
+  <polygon points="964.0,58.0 1056.0,92.0 964.0,126.0 872.0,92.0" fill="#131822" stroke="#2D3748" stroke-width="1.25" stroke-linejoin="round"/>
+  <circle cx="964.0" cy="92.0" r="2.6" fill="#0D1117" stroke="#252D3B" stroke-width="1.2"/>
+  <line x1="1066.0" y1="92.0" x2="1082.0" y2="92.0" stroke="#252D3B" stroke-width="1"/>
+  <text x="1090.0" y="95.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#788497">01 PROTOCOLS &amp; UI</text>
 
-  <!-- Right architectural stack diagram emblem -->
-  <rect x="869" y="34" width="297" height="272" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="885" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#6E7681">7 STACK PILLARS</text>
-  
-  <rect x="885" y="62" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="62" width="5" height="27" rx="2.5" fill="#58A6FF"/>
-  <text x="901" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">Protocols · MCP · A2A · Skills</text>
-  <rect x="885" y="96" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="96" width="5" height="27" rx="2.5" fill="#A371F7"/>
-  <text x="901" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">Agents · Coding · Sandboxes</text>
-  <rect x="885" y="130" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="130" width="5" height="27" rx="2.5" fill="#3FB950"/>
-  <text x="901" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">RAG · Vectors · OCR · Data</text>
-  <rect x="885" y="164" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="164" width="5" height="27" rx="2.5" fill="#F78166"/>
-  <text x="901" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">Training · RL · Kernels</text>
-  <rect x="885" y="198" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="198" width="5" height="27" rx="2.5" fill="#D29922"/>
-  <text x="901" y="216" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">Serving · Gateways · Routing</text>
-  <rect x="885" y="232" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="232" width="5" height="27" rx="2.5" fill="#F778BA"/>
-  <text x="901" y="250" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">Evals · Safety · Observability</text>
-  <rect x="885" y="266" width="265" height="27" rx="7" fill="#1C2128" stroke="#30363D" stroke-width="1"/>
-  <rect x="885" y="266" width="5" height="27" rx="2.5" fill="#39C5CF"/>
-  <text x="901" y="284" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#F0F6FC">Voice · Multimodal · Platforms</text>
+    <!-- Right pane: Measured architectural baseline -->
+    <line x1="816" y1="328" x2="1280" y2="328" stroke="#1B222E" stroke-width="1"/>
+    <line x1="848" y1="328" x2="848" y2="335" stroke="#252D3B" stroke-width="1"/><line x1="898" y1="328" x2="898" y2="332" stroke="#252D3B" stroke-width="1"/><line x1="948" y1="328" x2="948" y2="335" stroke="#252D3B" stroke-width="1"/><line x1="998" y1="328" x2="998" y2="332" stroke="#252D3B" stroke-width="1"/><line x1="1048" y1="328" x2="1048" y2="335" stroke="#252D3B" stroke-width="1"/><line x1="1098" y1="328" x2="1098" y2="332" stroke="#252D3B" stroke-width="1"/><line x1="1148" y1="328" x2="1148" y2="335" stroke="#252D3B" stroke-width="1"/><line x1="1198" y1="328" x2="1198" y2="332" stroke="#252D3B" stroke-width="1"/><line x1="1248" y1="328" x2="1248" y2="335" stroke="#252D3B" stroke-width="1"/>
+    <text x="848" y="357" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="1.2"
+          fill="#788497">7 PILLARS · 22 AREAS</text>
+    <text x="1248" y="357" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="1.2"
+          fill="#788497">0 ARCHIVED</text>
+  </g>
+
+  <!-- Crisp outer hairline frame -->
+  <rect x="0.5" y="0.5" width="1279" height="379" rx="12" fill="none" stroke="#252D3B" stroke-width="1"/>
 </svg>

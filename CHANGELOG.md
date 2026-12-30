@@ -15,7 +15,8 @@ First tagged release with a full catalog update.
   - **Kernels, Quantization and Model Optimization** (FlashAttention, Triton, FlashMLA, FlashInfer, Liger Kernel, LLM Compressor, Transformer Engine, bitsandbytes, safetensors, Tokenizers).
   - **Voice, Audio and Multimodal AI** (Pipecat, LiveKit Agents, TEN Framework, Whisper, faster-whisper, WhisperX, Moonshine, Kokoro, Chatterbox, Qwen3-TTS, CosyVoice, Moshi, Silero VAD, ComfyUI, Diffusers).
   - **AI App Platforms, Frontends and Workbenches** (Open WebUI, LibreChat, Dify, Langflow, n8n, LobeHub, AnythingLLM, Jan, CopilotKit, assistant-ui, json-render, Gradio, Streamlit).
-- Added 4 pairs of dark and light SVG visual assets in `assets/`: hero banner, end-to-end architecture map, four starter stack blueprints, and a catalog coverage chart.
+- Added dark and light architectural SVG visuals in `assets/` (hero banner, end-to-end stack map, and four starter stacks) plus a `1280x640` GitHub social preview (`assets/social-preview.png`).
+- Added a balanced two-column contents table and collapsible lookup notes in `README.md`.
 - Added `LICENSE` (CC0 1.0 Universal), `CONTRIBUTING.md`, `CHANGELOG.md`, a pull request template, an issue form, and a monthly GitHub Actions link checker.
 
 ### Changed
