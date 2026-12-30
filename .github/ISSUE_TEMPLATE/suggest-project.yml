@@ -1,0 +1,36 @@
+name: Suggest a Project or Report a Link
+description: Suggest an active open-source AI engineering tool or report a broken or archived link.
+title: "[Catalog] "
+labels: ["catalog"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options:
+        - Suggest a new open-source project
+        - Report an archived or moved repository
+        - Fix a broken link or license note
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Stack area
+      placeholder: e.g. AI Agents and Orchestration
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain in one or two plain sentences what this tool does or what needs to be fixed.
+    validations:
+      required: true

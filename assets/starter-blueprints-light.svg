@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="496" viewBox="0 0 1200 496" role="img" aria-label="Four Open-Source AI Engineering Starter Blueprints">
+  <rect x="0.5" y="0.5" width="1199" height="495" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="32" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1F2328">Four Proven Open-Source Starter Stacks</text>
+  <text x="32" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#57606A">Mix-and-match blueprints built entirely from actively maintained repositories in this index.</text>
+  
+  <g>
+    <rect x="32" y="84" width="556" height="186" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="32" y="84" width="5" height="186" rx="2.5" fill="#1A7F37"/>
+    <text x="52" y="112" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1A7F37">BLUEPRINT 01</text>
+    <text x="144" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2328">Production RAG &amp; Knowledge Stack</text>
+    <text x="52" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Answer questions from messy company PDFs and web pages with citations.</text>
+    <line x1="50" y1="146" x2="570" y2="146" stroke="#E6EAEF" stroke-width="1"/>
+    
+    <rect x="50" y="158" width="102" height="24" rx="6" fill="#DAFBE1"/>
+    <text x="101" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1A7F37">Ingest</text>
+    <text x="164" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Docling · Firecrawl</text>
+    <rect x="50" y="187" width="102" height="24" rx="6" fill="#DAFBE1"/>
+    <text x="101" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1A7F37">Store</text>
+    <text x="164" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Qdrant · pgvector</text>
+    <rect x="50" y="216" width="102" height="24" rx="6" fill="#DAFBE1"/>
+    <text x="101" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1A7F37">Retrieve</text>
+    <text x="164" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">LlamaIndex · Haystack</text>
+    <rect x="50" y="245" width="102" height="24" rx="6" fill="#DAFBE1"/>
+    <text x="101" y="261" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1A7F37">Eval &amp; Trace</text>
+    <text x="164" y="261" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Ragas · Langfuse</text>
+  </g>
+  <g>
+    <rect x="612" y="84" width="556" height="186" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="612" y="84" width="5" height="186" rx="2.5" fill="#8250DF"/>
+    <text x="632" y="112" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8250DF">BLUEPRINT 02</text>
+    <text x="724" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2328">Autonomous Tool &amp; Coding Agent Stack</text>
+    <text x="632" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Run multi-step agents safely with durable retries and persistent memory.</text>
+    <line x1="630" y1="146" x2="1150" y2="146" stroke="#E6EAEF" stroke-width="1"/>
+    
+    <rect x="630" y="158" width="102" height="24" rx="6" fill="#FBEFFF"/>
+    <text x="681" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">Orchestrate</text>
+    <text x="744" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">LangGraph · Pydantic AI</text>
+    <rect x="630" y="187" width="102" height="24" rx="6" fill="#FBEFFF"/>
+    <text x="681" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">Connect</text>
+    <text x="744" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">MCP · A2A · FastMCP</text>
+    <rect x="630" y="216" width="102" height="24" rx="6" fill="#FBEFFF"/>
+    <text x="681" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">Isolate</text>
+    <text x="744" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">OpenSandbox · E2B</text>
+    <rect x="630" y="245" width="102" height="24" rx="6" fill="#FBEFFF"/>
+    <text x="681" y="261" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">State &amp; Trace</text>
+    <text x="744" y="261" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Mem0 · Temporal · Opik</text>
+  </g>
+  <g>
+    <rect x="32" y="286" width="556" height="186" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="32" y="286" width="5" height="186" rx="2.5" fill="#9A6700"/>
+    <text x="52" y="314" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#9A6700">BLUEPRINT 03</text>
+    <text x="144" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2328">Private &amp; Local-First AI Stack</text>
+    <text x="52" y="337" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Keep prompts, documents, and models completely inside your own network.</text>
+    <line x1="50" y1="348" x2="570" y2="348" stroke="#E6EAEF" stroke-width="1"/>
+    
+    <rect x="50" y="360" width="102" height="24" rx="6" fill="#FFF8C5"/>
+    <text x="101" y="376" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6700">Serve</text>
+    <text x="164" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Ollama · llama.cpp · vLLM</text>
+    <rect x="50" y="389" width="102" height="24" rx="6" fill="#FFF8C5"/>
+    <text x="101" y="405" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6700">Route</text>
+    <text x="164" y="405" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">LiteLLM · Bifrost</text>
+    <rect x="50" y="418" width="102" height="24" rx="6" fill="#FFF8C5"/>
+    <text x="101" y="434" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6700">App UI</text>
+    <text x="164" y="434" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Open WebUI · LibreChat</text>
+    <rect x="50" y="447" width="102" height="24" rx="6" fill="#FFF8C5"/>
+    <text x="101" y="463" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6700">Search &amp; PII</text>
+    <text x="164" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Qdrant · Presidio</text>
+  </g>
+  <g>
+    <rect x="612" y="286" width="556" height="186" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="612" y="286" width="5" height="186" rx="2.5" fill="#BC4C00"/>
+    <text x="632" y="314" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#BC4C00">BLUEPRINT 04</text>
+    <text x="724" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2328">Fine-Tuning &amp; RL Post-Training Stack</text>
+    <text x="632" y="337" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">Curate datasets, train custom reasoning models, and ship fast inference.</text>
+    <line x1="630" y1="348" x2="1150" y2="348" stroke="#E6EAEF" stroke-width="1"/>
+    
+    <rect x="630" y="360" width="102" height="24" rx="6" fill="#FFF1E5"/>
+    <text x="681" y="376" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BC4C00">Data</text>
+    <text x="744" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">HF Datasets · DataTrove</text>
+    <rect x="630" y="389" width="102" height="24" rx="6" fill="#FFF1E5"/>
+    <text x="681" y="405" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BC4C00">Train / RL</text>
+    <text x="744" y="405" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Unsloth · TRL · verl</text>
+    <rect x="630" y="418" width="102" height="24" rx="6" fill="#FFF1E5"/>
+    <text x="681" y="434" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BC4C00">Benchmark</text>
+    <text x="744" y="434" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">Inspect AI · Harbor</text>
+    <rect x="630" y="447" width="102" height="24" rx="6" fill="#FFF1E5"/>
+    <text x="681" y="463" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BC4C00">Serve &amp; Track</text>
+    <text x="744" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1F2328">vLLM · SGLang · MLflow</text>
+  </g>
+</svg>

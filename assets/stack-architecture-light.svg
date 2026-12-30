@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770" role="img" aria-label="AI Engineering Stack Architecture Map">
+  <rect x="0.5" y="0.5" width="1199" height="769" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="32" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1F2328">End-to-End AI Engineering Stack Map</text>
+  <text x="32" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#57606A">How data, retrieval, protocols, agents, training, serving, and monitoring fit together in production.</text>
+  <text x="1168" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#6E7781">22 LAYERS · 375 TOOLS</text>
+  
+  <defs>
+    <marker id="arr-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6E7781"/>
+    </marker>
+  </defs>
+  <!-- Horizontal arrows row 1 -->
+  <line x1="394" y1="155" x2="416" y2="155" stroke="#6E7781" stroke-width="1.8" marker-end="url(#arr-light)"/>
+  <line x1="782" y1="155" x2="804" y2="155" stroke="#6E7781" stroke-width="1.8" marker-end="url(#arr-light)"/>
+  <!-- Horizontal arrows row 2 -->
+  <line x1="394" y1="319" x2="416" y2="319" stroke="#6E7781" stroke-width="1.8" marker-end="url(#arr-light)"/>
+  <line x1="782" y1="319" x2="804" y2="319" stroke="#6E7781" stroke-width="1.8" marker-end="url(#arr-light)"/>
+  <!-- Horizontal arrows row 3 -->
+  <line x1="394" y1="483" x2="416" y2="483" stroke="#6E7781" stroke-width="1.8" marker-end="url(#arr-light)"/>
+  <line x1="782" y1="483" x2="804" y2="483" stroke="#6E7781" stroke-width="1.8" marker-end="url(#arr-light)"/>
+  <!-- Vertical flow cues between rows -->
+  <line x1="600" y1="224" x2="600" y2="248" stroke="#6E7781" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arr-light)"/>
+  <line x1="988" y1="224" x2="988" y2="248" stroke="#6E7781" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arr-light)"/>
+  <line x1="600" y1="388" x2="600" y2="412" stroke="#6E7781" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arr-light)"/>
+  <line x1="600" y1="552" x2="600" y2="576" stroke="#6E7781" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arr-light)"/>
+
+  
+  <g>
+    <rect x="32" y="88" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="32" y="88" width="360" height="4" rx="2" fill="#1A7F37"/>
+    <rect x="48" y="104" width="26" height="20" rx="5" fill="#DAFBE1"/>
+    <text x="61" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1A7F37">01</text>
+    <text x="82" y="118.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Documents, OCR &amp; Data</text>
+    <text x="48" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Turn PDFs, web pages, and raw files into clean data.</text>
+    
+    <rect x="48.0" y="154.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Docling</text>
+    <rect x="120.3" y="154.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="129.3" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">MinerU</text>
+    <rect x="185.7" y="154.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="194.7" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Firecrawl</text>
+    <rect x="271.8" y="154.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="280.8" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Crawl4AI</text>
+    <rect x="48.0" y="181.0" width="93.9" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">HF Datasets</text>
+    <rect x="147.9" y="181.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="156.9" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">DuckDB</text>
+    <rect x="213.3" y="181.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="222.3" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Polars</text>
+  </g>
+  <g>
+    <rect x="420" y="88" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="420" y="88" width="360" height="4" rx="2" fill="#1A7F37"/>
+    <rect x="436" y="104" width="26" height="20" rx="5" fill="#DAFBE1"/>
+    <text x="449" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1A7F37">02</text>
+    <text x="470" y="118.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">RAG, Hybrid Search &amp; Vectors</text>
+    <text x="436" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Index embeddings, keywords, and graphs for lookup.</text>
+    
+    <rect x="436.0" y="154.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="445.0" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Qdrant</text>
+    <rect x="501.4" y="154.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="510.4" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Milvus</text>
+    <rect x="566.8" y="154.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="575.8" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">pgvector</text>
+    <rect x="646.0" y="154.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="655.0" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Weaviate</text>
+    <rect x="436.0" y="181.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="445.0" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LanceDB</text>
+    <rect x="508.3" y="181.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="517.3" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">RAGFlow</text>
+    <rect x="580.6" y="181.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="589.6" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LightRAG</text>
+  </g>
+  <g>
+    <rect x="808" y="88" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="808" y="88" width="360" height="4" rx="2" fill="#8250DF"/>
+    <rect x="824" y="104" width="26" height="20" rx="5" fill="#FBEFFF"/>
+    <text x="837" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">03</text>
+    <text x="858" y="118.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Agent Memory &amp; Context</text>
+    <text x="824" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Keep long-term state and trim noisy context.</text>
+    
+    <rect x="824.0" y="154.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="833.0" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Mem0</text>
+    <rect x="875.6" y="154.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="884.6" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Graphiti</text>
+    <rect x="954.8" y="154.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="963.8" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Letta</text>
+    <rect x="1013.3" y="154.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="1022.3" y="168.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Hindsight</text>
+    <rect x="824.0" y="181.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="833.0" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Cognee</text>
+    <rect x="889.4" y="181.0" width="87.0" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="898.4" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">OpenViking</text>
+    <rect x="982.4" y="181.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="991.4" y="195.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Headroom</text>
+  </g>
+  <g>
+    <rect x="32" y="252" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="32" y="252" width="360" height="4" rx="2" fill="#0969DA"/>
+    <rect x="48" y="268" width="26" height="20" rx="5" fill="#DDF4FF"/>
+    <text x="61" y="282" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0969DA">04</text>
+    <text x="82" y="282.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Protocols, MCP &amp; Skills</text>
+    <text x="48" y="303" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Connect models to tools, UIs, and other agents.</text>
+    
+    <rect x="48.0" y="318.0" width="38.7" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">MCP</text>
+    <rect x="92.7" y="318.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="101.7" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">FastMCP</text>
+    <rect x="165.0" y="318.0" width="38.7" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="174.0" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">A2A</text>
+    <rect x="209.7" y="318.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="218.7" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">AG-UI</text>
+    <rect x="268.2" y="318.0" width="100.8" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="277.2" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Agent Skills</text>
+    <rect x="48.0" y="345.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">AGENTS.md</text>
+    <rect x="134.1" y="345.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="143.1" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Composio</text>
+  </g>
+  <g>
+    <rect x="420" y="252" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="420" y="252" width="360" height="4" rx="2" fill="#8250DF"/>
+    <rect x="436" y="268" width="26" height="20" rx="5" fill="#FBEFFF"/>
+    <text x="449" y="282" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">05</text>
+    <text x="470" y="282.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Agents, Coding &amp; Workflows</text>
+    <text x="436" y="303" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Orchestrate tool loops, coding tasks, and durable retries.</text>
+    
+    <rect x="436.0" y="318.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="445.0" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LangGraph</text>
+    <rect x="522.1" y="318.0" width="93.9" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="531.1" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Pydantic AI</text>
+    <rect x="622.0" y="318.0" width="87.0" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="631.0" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Google ADK</text>
+    <rect x="436.0" y="345.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="445.0" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">OpenCode</text>
+    <rect x="515.2" y="345.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="524.2" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Codex</text>
+    <rect x="573.7" y="345.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="582.7" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Cline</text>
+    <rect x="632.2" y="345.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="641.2" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Temporal</text>
+  </g>
+  <g>
+    <rect x="808" y="252" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="808" y="252" width="360" height="4" rx="2" fill="#8250DF"/>
+    <rect x="824" y="268" width="26" height="20" rx="5" fill="#FBEFFF"/>
+    <text x="837" y="282" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8250DF">06</text>
+    <text x="858" y="282.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Sandboxes, Browsers &amp; Schemas</text>
+    <text x="824" y="303" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Run untrusted code, drive browsers, and enforce JSON.</text>
+    
+    <rect x="824.0" y="318.0" width="93.9" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="833.0" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">OpenSandbox</text>
+    <rect x="923.9" y="318.0" width="38.7" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="932.9" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">E2B</text>
+    <rect x="968.6" y="318.0" width="93.9" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="977.6" y="332.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Firecracker</text>
+    <rect x="824.0" y="345.0" width="93.9" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="833.0" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Browser Use</text>
+    <rect x="923.9" y="345.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="932.9" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Stagehand</text>
+    <rect x="1010.0" y="345.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="1019.0" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Outlines</text>
+    <rect x="1089.2" y="345.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="1098.2" y="359.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">BAML</text>
+  </g>
+  <g>
+    <rect x="32" y="416" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="32" y="416" width="360" height="4" rx="2" fill="#BC4C00"/>
+    <rect x="48" y="432" width="26" height="20" rx="5" fill="#FFF1E5"/>
+    <text x="61" y="446" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BC4C00">07</text>
+    <text x="82" y="446.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Training, RL &amp; Kernels</text>
+    <text x="48" y="467" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Fine-tune weights, run GRPO/RL, and optimize kernels.</text>
+    
+    <rect x="48.0" y="482.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">PyTorch</text>
+    <rect x="120.3" y="482.0" width="100.8" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="129.3" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Transformers</text>
+    <rect x="227.1" y="482.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="236.1" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Unsloth</text>
+    <rect x="299.4" y="482.0" width="38.7" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="308.4" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">TRL</text>
+    <rect x="48.0" y="509.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">verl</text>
+    <rect x="99.6" y="509.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="108.6" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">SkyRL</text>
+    <rect x="158.1" y="509.0" width="114.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="167.1" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">FlashAttention</text>
+  </g>
+  <g>
+    <rect x="420" y="416" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="420" y="416" width="360" height="4" rx="2" fill="#9A6700"/>
+    <rect x="436" y="432" width="26" height="20" rx="5" fill="#FFF8C5"/>
+    <text x="449" y="446" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6700">08</text>
+    <text x="470" y="446.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Inference &amp; GPU Serving</text>
+    <text x="436" y="467" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Serve models locally, on GPUs, or across K8s clusters.</text>
+    
+    <rect x="436.0" y="482.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="445.0" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">vLLM</text>
+    <rect x="487.6" y="482.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="496.6" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">SGLang</text>
+    <rect x="553.0" y="482.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="562.0" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">llama.cpp</text>
+    <rect x="639.1" y="482.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="648.1" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Ollama</text>
+    <rect x="704.5" y="482.0" width="38.7" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="713.5" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">MLX</text>
+    <rect x="436.0" y="509.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="445.0" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LMCache</text>
+    <rect x="508.3" y="509.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="517.3" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">llm-d</text>
+    <rect x="566.8" y="509.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="575.8" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">SkyPilot</text>
+  </g>
+  <g>
+    <rect x="808" y="416" width="360" height="134" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="808" y="416" width="360" height="4" rx="2" fill="#9A6700"/>
+    <rect x="824" y="432" width="26" height="20" rx="5" fill="#FFF8C5"/>
+    <text x="837" y="446" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6700">09</text>
+    <text x="858" y="446.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">AI Gateways &amp; Routing</text>
+    <text x="824" y="467" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Route across providers with failover, caching, and caps.</text>
+    
+    <rect x="824.0" y="482.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="833.0" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LiteLLM</text>
+    <rect x="896.3" y="482.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="905.3" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Bifrost</text>
+    <rect x="968.6" y="482.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="977.6" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Portkey</text>
+    <rect x="1040.9" y="482.0" width="100.8" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="1049.9" y="496.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Agent Router</text>
+    <rect x="824.0" y="509.0" width="100.8" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="833.0" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">agentgateway</text>
+    <rect x="930.8" y="509.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="939.8" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Kong</text>
+    <rect x="982.4" y="509.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="991.4" y="523.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">APISIX</text>
+  </g>
+  <g>
+    <rect x="32" y="580" width="272" height="162" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="32" y="580" width="272" height="4" rx="2" fill="#BF3989"/>
+    <rect x="48" y="596" width="26" height="20" rx="5" fill="#FFEFF7"/>
+    <text x="61" y="610" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BF3989">10</text>
+    <text x="82" y="610.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Evaluation &amp; Benchmarks</text>
+    <text x="48" y="631" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Score models, RAG, and agents.</text>
+    
+    <rect x="48.0" y="646.0" width="87.0" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Inspect AI</text>
+    <rect x="141.0" y="646.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="150.0" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Harbor</text>
+    <rect x="206.4" y="646.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="215.4" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">DeepEval</text>
+    <rect x="48.0" y="673.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="57.0" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Ragas</text>
+    <rect x="106.5" y="673.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="115.5" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">lm-eval</text>
+    <rect x="178.8" y="673.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="187.8" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">SWE-bench</text>
+  </g>
+  <g>
+    <rect x="320" y="580" width="272" height="162" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="320" y="580" width="272" height="4" rx="2" fill="#BF3989"/>
+    <rect x="336" y="596" width="26" height="20" rx="5" fill="#FFEFF7"/>
+    <text x="349" y="610" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BF3989">11</text>
+    <text x="370" y="610.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Safety &amp; Guardrails</text>
+    <text x="336" y="631" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Red-team models and block risks.</text>
+    
+    <rect x="336.0" y="646.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="345.0" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">promptfoo</text>
+    <rect x="422.1" y="646.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="431.1" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">garak</text>
+    <rect x="480.6" y="646.0" width="52.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="489.6" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">PyRIT</text>
+    <rect x="336.0" y="673.0" width="121.5" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="345.0" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">NeMo Guardrails</text>
+    <rect x="463.5" y="673.0" width="100.8" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="472.5" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">SkillSpector</text>
+    <rect x="336.0" y="700.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="345.0" y="714.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Presidio</text>
+  </g>
+  <g>
+    <rect x="608" y="580" width="272" height="162" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="608" y="580" width="272" height="4" rx="2" fill="#BF3989"/>
+    <rect x="624" y="596" width="26" height="20" rx="5" fill="#FFEFF7"/>
+    <text x="637" y="610" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#BF3989">12</text>
+    <text x="658" y="610.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">LLMOps &amp; Observability</text>
+    <text x="624" y="631" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Trace spans, costs, and latency.</text>
+    
+    <rect x="624.0" y="646.0" width="73.2" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="633.0" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Langfuse</text>
+    <rect x="703.2" y="646.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="712.2" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Opik</text>
+    <rect x="754.8" y="646.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="763.8" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Phoenix</text>
+    <rect x="624.0" y="673.0" width="93.9" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="633.0" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">OpenLLMetry</text>
+    <rect x="723.9" y="673.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="732.9" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">OpenLIT</text>
+    <rect x="796.2" y="673.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="805.2" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">MLflow</text>
+  </g>
+  <g>
+    <rect x="896" y="580" width="272" height="162" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="896" y="580" width="272" height="4" rx="2" fill="#0A7B83"/>
+    <rect x="912" y="596" width="26" height="20" rx="5" fill="#E0F7FA"/>
+    <text x="925" y="610" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0A7B83">13</text>
+    <text x="946" y="610.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1F2328">Voice &amp; App Platforms</text>
+    <text x="912" y="631" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Build voice agents and UIs.</text>
+    
+    <rect x="912.0" y="646.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="921.0" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Pipecat</text>
+    <rect x="984.3" y="646.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="993.3" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LiveKit</text>
+    <rect x="1056.6" y="646.0" width="66.3" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="1065.6" y="660.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Whisper</text>
+    <rect x="912.0" y="673.0" width="59.4" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="921.0" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Kokoro</text>
+    <rect x="977.4" y="673.0" width="80.1" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="986.4" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">LibreChat</text>
+    <rect x="1063.5" y="673.0" width="87.0" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="1072.5" y="687.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Open WebUI</text>
+    <rect x="912.0" y="700.0" width="45.6" height="21" rx="5" fill="#EAEEF2" stroke="#E6EAEF" stroke-width="1"/>
+    <text x="921.0" y="714.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#1F2328">Dify</text>
+  </g>
+</svg>

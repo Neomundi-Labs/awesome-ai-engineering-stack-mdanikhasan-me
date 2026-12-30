@@ -1,0 +1,80 @@
+name: Check Catalog Links
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-repos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify GitHub repositories and check for duplicates
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, sys, urllib.request, urllib.error
+
+          text = open("README.md", encoding="utf-8").read()
+          pattern = re.compile(r"^- \[([^\]]+)\]\((https://github\.com/([^/\s]+)/([^/\s)#]+))\)\s*-\s*(.+)$", re.M)
+          entries = pattern.findall(text)
+          print(f"Checking {len(entries)} GitHub repository entries...")
+
+          seen = set()
+          errors = []
+          token = os.environ.get("GH_TOKEN", "")
+
+          for name, url, owner, repo, desc in entries:
+              key = f"{owner}/{repo}".lower()
+              if key in seen:
+                  errors.append(f"Duplicate entry: {owner}/{repo}")
+              seen.add(key)
+
+          # Query GitHub GraphQL API in batches of 40
+          pairs = sorted(seen)
+          for i in range(0, len(pairs), 40):
+              chunk = pairs[i:i+40]
+              fields = []
+              for j, slug in enumerate(chunk):
+                  o, r = slug.split("/", 1)
+                  fields.append(f'r{j}: repository(owner: "{o}", name: "{r}") {{ nameWithOwner isArchived isDisabled }}')
+              query = "query {\n" + "\n".join(fields) + "\n}"
+              req = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=json.dumps({"query": query}).encode("utf-8"),
+                  headers={
+                      "Authorization": f"bearer {token}",
+                      "Content-Type": "application/json",
+                      "User-Agent": "awesome-ai-engineering-stack-checker",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  payload = json.loads(resp.read().decode("utf-8"))
+              data = payload.get("data") or {}
+              for j, slug in enumerate(chunk):
+                  info = data.get(f"r{j}")
+                  if not info:
+                      errors.append(f"Missing or 404 repo: {slug}")
+                  elif info.get("isArchived"):
+                      errors.append(f"Archived repo: {info['nameWithOwner']}")
+                  elif info.get("isDisabled"):
+                      errors.append(f"Disabled repo: {info['nameWithOwner']}")
+
+          if errors:
+              print("Catalog check failed:")
+              for err in errors:
+                  print("  -", err)
+              sys.exit(1)
+
+          print(f"All {len(pairs)} repositories are live, unique, and non-archived.")
+          EOF
